@@ -7,12 +7,12 @@
             "esModuleInterop": true,
             "skipLibCheck": true,
             "forceConsistentCasingInFileNames": true,
-            // "baseUrl": "./",
-            // "paths": {
-            //     "*": [
-            //         "node_modules/*"
-            //     ]
-            // }
+            "baseUrl": "./",
+            "paths": {
+                "*": [
+                    "node_modules/*"
+                ]
+            }
         },
         "include": [
             "./**/*.ts"
