@@ -5,7 +5,7 @@
 
 // MASALAN: palindromCheck("dad") return true;  palindromCheck("son") return false;
 
-function palindromCheck(input:string){
+function palindromCheck(input:string):boolean{
     let word = input.split("");
     let reversed: string[] = [] ;
     const newList = word.map((ele) =>{
