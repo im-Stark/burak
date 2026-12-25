@@ -1,5 +1,7 @@
 import express, { urlencoded } from "express";
 import path from "path";
+import router from "./router";
+import routerAdmin from "./routerAdmin";
 // 1 ENTERANCE
 const app =express()
 console.log("__dirname:", __dirname)
@@ -16,5 +18,8 @@ app.set('view engine', 'ejs');
 
 
 // 4 ROUTERS
+app.use("/admin", routerAdmin)
+app.use("/", router)
+
 
 export default app;
