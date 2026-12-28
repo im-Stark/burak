@@ -1,6 +1,6 @@
 import { T } from '../libs/types/common';
 import express, { Request, Response } from 'express';
-
+import MemberService from '../models/Member.service';
 const restaurantController: T = {};
 
 restaurantController.goHome = (req: Request, res: Response) => {
@@ -32,6 +32,16 @@ restaurantController.processLogin = (req: Request, res: Response) => {
 
     } catch (err) {
         console.log("Error, processLogin:", err)
+    }
+};
+restaurantController.processSignup = (req: Request, res: Response) => {
+    try {
+        console.log('process Signup')
+        console.log('body:', req.body)
+        res.send("DONE")
+
+    } catch (err) {
+        console.log("Error, processSignup:", err)
     }
 };
 
