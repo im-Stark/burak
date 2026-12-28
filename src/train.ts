@@ -1,3 +1,32 @@
+/*Project standards
+- Loffin standards
+- naming standards
+        function, method, variable = CAMEL 
+        class => PASCAL  
+        folder: KEBAB
+        css => SNAKE 
+- ERROR HANDLING
+
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 // TASK N:
 
@@ -5,29 +34,29 @@
 
 // MASALAN: palindromCheck("dad") return true;  palindromCheck("son") return false;
 
-function palindromCheck(input:string):boolean{
-    let word = input.split("");
-    let reversed: string[] = [] ;
-    const newList = word.map((ele) =>{
-        reversed.push(ele);
-    })
-    reversed.reverse()
+// function palindromCheck(input:string):boolean{
+//     let word = input.split("");
+//     let reversed: string[] = [] ;
+//     const newList = word.map((ele) =>{
+//         reversed.push(ele);
+//     })
+//     reversed.reverse()
 
-    let text:string = '';
-    for(let i =0; i< reversed.length; i++){
-        text+=reversed[i]
-    }
+//     let text:string = '';
+//     for(let i =0; i< reversed.length; i++){
+//         text+=reversed[i]
+//     }
 
-    if(input  === text){
-        console.log('This word is Polindrome:', input)
-        return true;
-    }else{
-        return false;
-    }
+//     if(input  === text){
+//         console.log('This word is Polindrome:', input)
+//         return true;
+//     }else{
+//         return false;
+//     }
    
-}
+// }
 
-console.log(palindromCheck("pop"))
+// console.log(palindromCheck("pop"))
 
 
 

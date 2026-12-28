@@ -1,5 +1,5 @@
-import {T} from '../libs/types/common';
-import express, {Request, Response} from 'express';
+import { T } from '../libs/types/common';
+import express, { Request, Response } from 'express';
 
 const memberController: T = {};
 //REACT
