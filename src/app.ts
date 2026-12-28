@@ -3,13 +3,14 @@ import path from "path";
 import router from "./router";
 import routerAdmin from "./router-admin";
 import morgan from 'morgan';
+import { MORGAN_FORMAT } from "./libs/types/config";
 // 1 ENTERANCE
 const app = express()
 console.log("__dirname:", __dirname)
 app.use(express.static(path.join(__dirname, "public")))
 app.use(urlencoded({ extended: true }))
 app.use(express.json());
-app.use(morgan(`:method :url :response-time [:status]`));
+app.use(morgan(MORGAN_FORMAT));
 // 2 SESSIONS
 
 // 3 VIEWS
