@@ -11,9 +11,11 @@ function calculateSumOfNumbers(arr: unknown[]): number {
     let sum: number = 0;
 
     for (let i = 0; i < arr.length; i++) {
-        if (typeof arr[i] === "number") {
+        const value = arr[i];
+        if (typeof value === "number") {
         //agar number ga teng bolsa qosh
-            sum += arr[i];
+        sum += value
+        // console.log(sum += value)
         }
     }
 
