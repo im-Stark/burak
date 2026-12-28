@@ -7,20 +7,23 @@
 
 // Yuqoridagi misolda array tarkibida faqatgina ikkita yagona son mavjud bular 10 hamda 35
 // Qolganlari nested bo'lib yoki type'lari number emas
+
 function calculateSumOfNumbers(arr: unknown[]): number {
     let sum: number = 0;
 
     for (let i = 0; i < arr.length; i++) {
-        if (typeof arr[i] === "number") {
+        const value = arr[i];
+        if (typeof value === "number") {
         //agar number ga teng bolsa qosh
-            sum += arr[i];
+        sum += value
+        // console.log(sum += value)
         }
     }
 
     return sum;
 }
 
-console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
+console.log(calculateSumOfNumbers([20, "10", { son: 10 }, true, 35]));
 
 
 
