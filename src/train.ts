@@ -11,9 +11,9 @@ MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 function objectToArray(obj:{}){
     let paired = Object.entries(obj) 
 
-    const nestedList = paired.map((ele) =>{
-        console.log(ele)
-    })
+    // const nestedList = paired.map((ele) =>{
+    //     console.log(ele)
+    // })
     return paired;
 }
 
