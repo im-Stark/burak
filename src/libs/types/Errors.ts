@@ -14,6 +14,9 @@ export enum Message {
     NO_DATA_FOUND = "No data found!",
     CREATE_FAILED = "Create is failed!",
     UPDATE_FAILED = "Update is failed!",
+    NO_MEMBER_NICK = "No memer with that name!",
+    USED_NICK_PHONE = "You are inserting already existing phone number!",
+    WRONG_PASSWORD = "Wrong password, try again!"
 }
 
 class Errors extends Error {
