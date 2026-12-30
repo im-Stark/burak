@@ -43,7 +43,7 @@ const MemberSchema = new Schema({
         type: String
     },
 
-    memberPoins: {
+    memberPoints: {
         type: Number,
         default: 0
     },
