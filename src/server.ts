@@ -2,7 +2,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 import app from './app'
 import mongoose  from 'mongoose';
-//TCP
+//TCP connection
 mongoose.connect(process.env.MONGO_URL as string, {})
 .then((data) =>{
     console.log("MongoDB connection succedd")

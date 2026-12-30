@@ -10,7 +10,7 @@ console.log("__dirname:", __dirname)
 app.use(express.static(path.join(__dirname, "public")))
 app.use(urlencoded({ extended: true }))
 app.use(express.json());
-app.use(morgan(MORGAN_FORMAT));
+app.use(morgan(MORGAN_FORMAT)); 
 // 2 SESSIONS
 
 // 3 VIEWS
