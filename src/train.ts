@@ -7,7 +7,7 @@ Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
 MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 
 */
-
+//test
 function objectToArray(obj:{}){
     let paired = Object.entries(obj) 
 
