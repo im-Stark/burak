@@ -13,7 +13,7 @@ Ushbu misolda, 'model' string, objectning propertysiga mos kelganligi uchun 'tru
 function hasProperty(obj: Record<string, unknown>, ele:string) {
     const element = ele;
     const props = obj;
-    const rs = Object.entries(props);
+    // const rs = Object.entries(props);
     for(let i in props){
         if(i === element || props[i] === element){
             return true;
