@@ -1,4 +1,38 @@
 /*
+        TASK Q:
+
+Shunday function yozing, u 2 ta parametrga ega bo'lib
+birinchisi object, ikkinchisi string bo'lsin.
+Agar qabul qilinayotgan ikkinchi string, objectning
+biror bir propertysiga mos kelsa, 'true', aks holda mos kelmasa 'false' qaytarsin.
+
+MASALAN: hasProperty({ name: "BMW", model: "M3" }, "model"); return true;
+Ushbu misolda, 'model' string, objectning propertysiga mos kelganligi uchun 'true' natijani qaytarmoqda
+*/
+
+function hasProperty(obj:{}, ele:string) {
+    const element = ele;
+    const props = obj;
+    const rs = Object.entries(props);
+    for(let i in props){
+        if(i === element ){
+            return true;
+        }
+    }
+    // console.log("rs: ",rs)
+
+    // console.log(props)
+    // return true;    
+
+}
+
+const result = hasProperty({ name: "BMW", model: "M3" }, "model");
+console.log(result);
+
+
+
+
+/*
 Traditional FD => BSSR => EJS
 Modern FD => SPA = > REACT
 */
@@ -13,17 +47,17 @@ MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 
 */
 //test
-function objectToArray(obj:{}){
-    let paired = Object.entries(obj) 
+// function objectToArray(obj:{}){
+//     let paired = Object.entries(obj) 
 
-    // const nestedList = paired.map((ele) =>{
-    //     console.log(ele)
-    // })
-    return paired;
-}
+//     // const nestedList = paired.map((ele) =>{
+//     //     console.log(ele)
+//     // })
+//     return paired;
+// }
 
-const result = objectToArray({a: 10, b: 20});
-console.log(result)
+// const result = objectToArray({a: 10, b: 20});
+// console.log(result)
 
     /*
     Objectlarni arrayga key va value lariiga ozgartiradi misol uchun;
