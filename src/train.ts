@@ -1,4 +1,9 @@
 /*
+Traditional FD => BSSR => EJS
+Modern FD => SPA = > REACT
+*/
+
+/*
 TASK P:
 
 Parametr sifatida yagona object qabul qiladigan function yozing.

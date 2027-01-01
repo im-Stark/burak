@@ -52,9 +52,9 @@ restaurantController.processSignup = async (req: Request, res: Response) => {
         newMember.memberType = MemberType.RESTAURANT;
 
         const memberSerice = new MemberService();
-        await memberSerice.processSignup(newMember);
+        const result =await memberSerice.processSignup(newMember);
 
-        res.send("DONE")
+        res.send(result)
 
     } catch (err) {
         console.log("Error, processSignup:", err);
